@@ -16,6 +16,8 @@ import sys
 import json
 import os
 
+import utils.transport
+import utils.session
 REPO_ROOT = os.path.join(os.path.dirname(__file__), "..", "..")
 
 VERSION_RS    = os.path.join(REPO_ROOT, "crates/desktop/artcraft/src/version.rs")
